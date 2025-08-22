@@ -27,7 +27,7 @@ import java.io.IOException;
  * A vector with three components.             
  */
 @ApiModel(description = "A vector with three components.             ")
-@javax.annotation.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
+@javax.annotation.processing.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
 public class Vector3 {
   @SerializedName("x")
   private Double x = null;

@@ -29,7 +29,7 @@ import java.time.OffsetDateTime;
  * File Version
  */
 @ApiModel(description = "File Version")
-@javax.annotation.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
+@javax.annotation.processing.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
 public class FileVersion extends StorageFile {
   @SerializedName("VersionId")
   private String versionId = null;
