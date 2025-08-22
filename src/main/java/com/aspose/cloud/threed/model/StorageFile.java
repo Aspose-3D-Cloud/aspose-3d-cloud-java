@@ -28,7 +28,7 @@ import java.time.OffsetDateTime;
  * File or folder information
  */
 @ApiModel(description = "File or folder information")
-@javax.annotation.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
+@javax.annotation.processing.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
 
 public class StorageFile {
   @SerializedName("Name")

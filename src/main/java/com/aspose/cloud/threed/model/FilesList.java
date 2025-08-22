@@ -30,7 +30,7 @@ import java.util.List;
  * Files list
  */
 @ApiModel(description = "Files list")
-@javax.annotation.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
+@javax.annotation.processing.Generated(value = "io.swagger.codegen.languages.JavaClientCodegen", date = "2020-05-09T10:19:53.827+08:00")
 public class FilesList {
   @SerializedName("Value")
   private List<StorageFile> value = null;
